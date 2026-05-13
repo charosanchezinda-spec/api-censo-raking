@@ -16,12 +16,6 @@ Endpoints disponibles
     /estratos/{provincia}      → proporción de población por municipio
     /docs                      → documentación interactiva
 
-Despliegue en Railway
----------------------
-    1. Subir api_censo.py y requirements.txt a GitHub
-    2. Crear cuenta en https://railway.app
-    3. New Project → Deploy from GitHub repo
-    4. Reemplazar localhost:8000 en tracking_electoral.py por la URL que asigna Railway
 """
 
 from fastapi import FastAPI, HTTPException
